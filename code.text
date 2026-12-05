@@ -14,9 +14,15 @@ uv add langchain-openai       # For OpenAI models
 uv add langchain-anthropic    # For Anthropic models
 uv add langchain-google-genai # For Google models
 
-v add python-dotenv
+uv add python-dotenv black isort
 
 
+.gitignore    --> api cant push. --> google python gitignore , copy and pasete on this file
+
+
+.env
+
+uv add langchain-ollama
 
 
 
