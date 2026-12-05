@@ -1,0 +1,42 @@
+ git checkout --orphan project/helloworld. --> new branch
+
+git rm -rf . --> remove all files
+
+
+pip  install uv
+
+uv init --no-package
+
+uv add langchain
+
+
+uv add langchain-openai       # For OpenAI models
+uv add langchain-anthropic    # For Anthropic models
+uv add langchain-google-genai # For Google models
+
+v add python-dotenv
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
